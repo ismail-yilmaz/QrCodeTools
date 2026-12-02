@@ -1,0 +1,11 @@
+uses
+	Core;
+
+file
+	QrCode.h,
+	QrCode.cpp,
+	Docs readonly separator,
+	src.tpp,
+	Info readonly separator,
+	Copying;
+

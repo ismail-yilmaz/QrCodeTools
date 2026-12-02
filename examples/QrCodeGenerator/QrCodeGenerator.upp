@@ -1,0 +1,14 @@
+description "A high quality QR Code generator app example, using QrCode and QrDraw\377";
+
+uses
+	CtrlLib,
+	QrDraw;
+
+file
+	QrCodeGen.h,
+	QrCodeGen.cpp,
+	QrCodeGen.lay;
+
+mainconfig
+	"" = "GUI";
+

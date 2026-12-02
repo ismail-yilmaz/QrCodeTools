@@ -1,0 +1,13 @@
+uses
+	Core,
+	QrCode,
+	Painter;
+
+file
+	QrDraw.h,
+	QrDraw.cpp,
+	Docs readonly separator,
+	src.tpp,
+	Info readonly separator,
+	Copying;
+

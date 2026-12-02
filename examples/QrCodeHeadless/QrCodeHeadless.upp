@@ -1,0 +1,12 @@
+description "A headless QR Code generator, using QrCode and QrDraw\377";
+
+uses
+	Core,
+	QrDraw;
+
+file
+	QrCodeHeadless.cpp;
+
+mainconfig
+	"" = "";
+

@@ -1,0 +1,11 @@
+uses
+	Core,
+	QrCode;
+
+file
+	main.cpp;
+
+mainconfig
+	"" = "",
+	"" = "";
+
