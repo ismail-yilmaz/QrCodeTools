@@ -1,6 +1,6 @@
-LAYOUT(QrGenLayout, 576, 520)
+LAYOUT(QrGenLayout, 576, 504)
 	ITEM(Upp::Label, presetlbl, SetLabel(t_("Template")).LeftPosZ(16, 68).TopPosZ(16, 22))
-	ITEM(Upp::DropList, presetdrop, Tip(t_("Select a preset QR format template")).RightPosZ(46, 240).TopPosZ(14, 24))
+	ITEM(Upp::DropList, presetdrop, Tip(t_("Select a preset QR format template")).RightPosZ(46, 438).TopPosZ(14, 24))
 	ITEM(Upp::Button, helpbtn, SetLabel(t_("?")).Tip(t_("About and copyright information")).RightPosZ(16, 24).TopPosZ(14, 24))
 	ITEM(Upp::Label, inputlbl, SetLabel(t_("Text or URL")).LeftPosZ(16, 160).TopPosZ(48, 20))
 	ITEM(Upp::Label, bytelbl, SetAlign(Upp::ALIGN_RIGHT).RightPosZ(16, 180).TopPosZ(48, 20))

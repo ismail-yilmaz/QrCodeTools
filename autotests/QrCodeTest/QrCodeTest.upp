@@ -1,11 +1,8 @@
 uses
 	Core,
-	QrCode;
+	QrCode,
+	QrDraw;
 
 file
 	main.cpp;
-
-mainconfig
-	"" = "",
-	"" = "";
 
